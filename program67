@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+struct Mobile {
+    char brand[30];
+    char model[30];
+    int ram;        // in GB
+    int storage;    // in GB
+    float price;
+};
+
+int main() {
+    struct Mobile m;
+
+    printf("Enter Mobile Brand: ");
+    scanf("%s", m.brand);
+
+    printf("Enter Mobile Model: ");
+    scanf("%s", m.model);
+
+    printf("Enter RAM (GB): ");
+    scanf("%d", &m.ram);
+
+    printf("Enter Storage (GB): ");
+    scanf("%d", &m.storage);
+
+    printf("Enter Price: ");
+    scanf("%f", &m.price);
+
+    printf("\n--- Mobile Details ---\n");
+    printf("Brand   : %s\n", m.brand);
+    printf("Model   : %s\n", m.model);
+    printf("RAM     : %d GB\n", m.ram);
+    printf("Storage : %d GB\n", m.storage);
+    printf("Price   : %.2f\n", m.price);
+
+    return 0;
+}
